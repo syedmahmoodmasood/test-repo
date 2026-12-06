@@ -14,19 +14,19 @@
 
 ## Professional Summary
 
-Strategic marketing communication leader with **[XX]+ years** of experience building brands, leading integrated campaigns, and managing corporate reputation across [industries, e.g. FMCG, telecom, banking, tech]. Leads multidisciplinary teams across brand, PR, digital, content, and internal communication, with a record of growing brand awareness, earned media, and marketing-driven revenue. Trusted advisor to the C-suite on messaging, crisis communication, and stakeholder engagement in Pakistan and [regional/international markets].
+Marketing communication leader with **[XX]+ years** in [industries, e.g. FMCG, telecom, banking]. Grew [brand] awareness from **[X%] to [Y%]** and drove **[PKR XX M]** in campaign-attributed revenue. Leads integrated brand, PR, digital and content teams, and advises the C-suite on reputation and crisis communication.
+
+### Career Highlights
+
+- **[Biggest result]:** [e.g. Led the [brand] relaunch that lifted market share by [X%] in [X] months.]
+- **[Recognition]:** [e.g. Effie Pakistan [Gold/Silver], [Year], for [campaign name].]
+- **[Scale]:** [e.g. Built and led a team of [X] and owned a [PKR XX M] annual budget.]
 
 ---
 
 ## Core Competencies
 
-| Strategy & Brand | Communication & PR | Digital & Performance | Leadership |
-|---|---|---|---|
-| Integrated Marketing Communication (IMC) | Corporate & Media Relations | Social Media Strategy | Team Building & Mentoring |
-| Brand Positioning & Architecture | Crisis & Reputation Management | Content Marketing & SEO | Budget Ownership ([PKR XX M]) |
-| Go-to-Market & Product Launches | Executive Communication & Thought Leadership | Paid Media (Meta, Google, TikTok) | Agency & Vendor Management |
-| Consumer Insights & Research | Internal & Change Communication | Marketing Analytics & Attribution | Cross-functional Stakeholder Management |
-| ATL / BTL / TTL Campaigns | CSR & Sustainability Communication | Influencer & Creator Partnerships | KPI & OKR Setting |
+Integrated Marketing Communication · Brand Strategy & Positioning · Corporate Communication & PR · Crisis & Reputation Management · Digital & Social Media Strategy · Content Marketing · Marketing Analytics · AI & Marketing Automation · Agency & Budget Management · Team Leadership
 
 ---
 
@@ -42,15 +42,13 @@ Strategic marketing communication leader with **[XX]+ years** of experience buil
 - Directed **[X]** integrated campaigns across TV, digital, OOH, and activations, generating **[X M] reach** and **[X%] increase in leads/sales**.
 - Built the earned-media program, securing **[X]+ placements** in [Dawn, Express Tribune, Business Recorder, Geo, ARY, international outlets] and growing share of voice by **[X%]**.
 - Grew owned social audiences from **[X K] to [Y K]** and engagement rate by **[X%]** through an always-on content strategy.
+- Introduced generative AI tools and marketing automation ([e.g. HubSpot, ChatGPT, Midjourney]), cutting content production time by **[X%]** and linking campaigns to **[X%]** of pipeline/revenue.
 - Managed communication during **[a crisis / major event]**, protecting brand sentiment and keeping negative coverage to **[X]**.
-- Cut agency and media costs by **[X%]** through renegotiation and moving [function] in-house.
-- Partner with the CEO and leadership on corporate narrative, executive visibility, and internal communication for **[X] employees**.
 
 ### [Previous Title, e.g. Senior Manager / Manager, Marketing Communication]
 **[Company Name]** · [City, Pakistan] · [Mon YYYY] – [Mon YYYY]
 
 - Launched **[product/service]** with a [X]-week IMC campaign that delivered **[X] customers / PKR [X] M revenue** in the first [quarter].
-- Managed creative, media, PR, and digital agencies with a combined budget of **[PKR XX M]**.
 - Introduced a marketing dashboard tracking **[KPIs]**, improving campaign ROI by **[X%]**.
 - Led **[X]** flagship events and sponsorships, including **[event name]**, with **[X]** attendees.
 
@@ -63,7 +61,7 @@ Strategic marketing communication leader with **[XX]+ years** of experience buil
 
 ---
 
-## Selected Achievements & Awards
+## Awards & Speaking
 
 - **[Award name, e.g. Effie Pakistan / PAS Award / Brand of the Year]** · [Year] · for [campaign name]
 - **[Recognition, e.g. "Top 40 Under 40 Marketers"]** · [Organisation] · [Year]
