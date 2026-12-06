@@ -3,11 +3,13 @@
   Replace every [BRACKETED PLACEHOLDER] with your real details.
   Replace every metric like [X%] with a real, verifiable number, or delete the line.
   Delete any bullet that does not apply to you. Aim for 2 pages maximum.
+  Before each application, copy 3-5 key phrases from the job ad into the
+  summary and bullets. Send it as a PDF named "Firstname-Lastname-Resume.pdf".
 -->
 
 # [FULL NAME]
 
-**Head of Marketing Communication**
+**Head of Marketing Communication** | Brand · Corporate Communication · Integrated Campaigns · [Industry]
 [City], Pakistan · [+92 3XX XXXXXXX] · [email@example.com] · [linkedin.com/in/your-profile] · [portfolio-or-website.com]
 
 ---
@@ -37,13 +39,12 @@ Integrated Marketing Communication · Brand Strategy & Positioning · Corporate 
 
 *[One line on the company: industry, size, market, e.g. "Leading [industry] company with [X] employees and operations in [X] cities."]*
 
-- Lead a team of **[X]** across brand, PR, digital, content, and events; own an annual marketing budget of **[PKR XX M / USD XX K]**.
+- Lead a **[X]-person** team across brand, PR, digital, content and events, and own a **[PKR XX M]** annual budget. Grew the team from [X] to [Y] and promoted [X] people.
+- Advise the CEO on corporate narrative and crisis communication. Led the response to **[crisis / major event]**, keeping negative coverage to **[X]** stories and sentiment above **[X%]** positive.
 - Defined and rolled out the **[brand refresh / new positioning]**, lifting aided brand awareness from **[X%] to [Y%]** within [X] months.
-- Directed **[X]** integrated campaigns across TV, digital, OOH, and activations, generating **[X M] reach** and **[X%] increase in leads/sales**.
+- Directed **[X]** integrated campaigns across TV, digital, OOH, and activations, generating **[X M] reach**, **[X K] new social followers** and a **[X%] increase in leads/sales**.
 - Built the earned-media program, securing **[X]+ placements** in [Dawn, Express Tribune, Business Recorder, Geo, ARY, international outlets] and growing share of voice by **[X%]**.
-- Grew owned social audiences from **[X K] to [Y K]** and engagement rate by **[X%]** through an always-on content strategy.
 - Introduced generative AI tools and marketing automation ([e.g. HubSpot, ChatGPT, Midjourney]), cutting content production time by **[X%]** and linking campaigns to **[X%]** of pipeline/revenue.
-- Managed communication during **[a crisis / major event]**, protecting brand sentiment and keeping negative coverage to **[X]**.
 
 ### [Previous Title, e.g. Senior Manager / Manager, Marketing Communication]
 **[Company Name]** · [City, Pakistan] · [Mon YYYY] – [Mon YYYY]
@@ -55,9 +56,9 @@ Integrated Marketing Communication · Brand Strategy & Positioning · Corporate 
 ### [Earlier Title, e.g. Brand Manager / Communication Executive]
 **[Company Name]** · [City, Pakistan] · [Mon YYYY] – [Mon YYYY]
 
-- Supported brand campaigns for **[brand/portfolio]**, contributing to **[X%]** market-share growth.
-- Wrote press releases, speeches, and corporate content; built relationships with **[X]+ journalists**.
-- Coordinated BTL activations across **[X]** cities.
+- Ran [X] brand campaigns for **[brand/portfolio]**, contributing to **[X%]** market-share growth in [X] years.
+- Built a network of **[X]+ journalists** and secured **[X]** press stories a year from press releases, speeches and op-eds.
+- Delivered BTL activations in **[X]** cities, reaching **[X K]** consumers and beating sales targets by **[X%]**.
 
 ---
 
@@ -87,16 +88,8 @@ Integrated Marketing Communication · Brand Strategy & Positioning · Corporate 
 
 ---
 
-## Tools & Platforms
+## Tools & Languages
 
-[Google Analytics 4] · [Meta Business Suite] · [Google Ads] · [HubSpot / Salesforce] · [Hootsuite / Sprout Social] · [Meltwater / Cision] · [Canva / Adobe Creative Cloud] · [Looker Studio / Power BI] · [Asana / Trello]
+**Tools:** [Google Analytics 4] · [Meta Business Suite] · [Google Ads] · [HubSpot / Salesforce] · [Sprout Social] · [Meltwater / Cision] · [Canva / Adobe Creative Cloud] · [Looker Studio / Power BI] · [ChatGPT / Gemini]
 
----
-
-## Languages
-
-English (Professional) · Urdu (Native) · [Other]
-
----
-
-*References available on request.*
+**Languages:** English (Professional) · Urdu (Native) · [Other]
